@@ -1,0 +1,148 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Admin User",
+      "email": "admin@example.com",
+      "password": "admin123",
+      "role": "admin"
+    },
+    {
+      "id": 2,
+      "name": "Normal User",
+      "email": "user@example.com",
+      "password": "user123",
+      "role": "user"
+    }
+  ],
+  "expenses": [
+    {
+      "id": 1,
+      "date": "2025-01-04",
+      "category": "Food",
+      "amount": 18.75,
+      "description": "Lunch with team",
+      "createdBy": "admin@example.com"
+    },
+    {
+      "id": 2,
+      "date": "2025-01-12",
+      "category": "Transport",
+      "amount": 42.5,
+      "description": "Monthly metro pass",
+      "createdBy": "user@example.com"
+    },
+    {
+      "id": 3,
+      "date": "2025-02-02",
+      "category": "Shopping",
+      "amount": 1200,
+      "description": "For Rajo festival",
+      "createdBy": "admin@example.com"
+    },
+    {
+      "id": 4,
+      "date": "2025-02-14",
+      "category": "Entertainment",
+      "amount": 65,
+      "description": "Concert tickets",
+      "createdBy": "user@example.com"
+    },
+    {
+      "id": 5,
+      "date": "2025-03-01",
+      "category": "Bills",
+      "amount": 85.25,
+      "description": "Electricity bill",
+      "createdBy": "admin@example.com"
+    },
+    {
+      "id": 6,
+      "date": "2025-03-08",
+      "category": "Health",
+      "amount": 34.75,
+      "description": "Pharmacy purchase",
+      "createdBy": "user@example.com"
+    },
+    {
+      "id": 7,
+      "date": "2025-03-19",
+      "category": "Education",
+      "amount": 220,
+      "description": "Online course subscription",
+      "createdBy": "admin@example.com"
+    },
+    {
+      "id": 8,
+      "date": "2025-04-05",
+      "category": "Food",
+      "amount": 14.5,
+      "description": "Breakfast meeting",
+      "createdBy": "user@example.com"
+    },
+    {
+      "id": 9,
+      "date": "2025-04-15",
+      "category": "Transport",
+      "amount": 28,
+      "description": "Ride-share to airport",
+      "createdBy": "admin@example.com"
+    },
+    {
+      "id": 10,
+      "date": "2025-05-09",
+      "category": "Shopping",
+      "amount": 58.9,
+      "description": "Work shoes",
+      "createdBy": "user@example.com"
+    },
+    {
+      "id": 11,
+      "date": "2025-05-20",
+      "category": "Bills",
+      "amount": 49.99,
+      "description": "Internet service",
+      "createdBy": "admin@example.com"
+    },
+    {
+      "id": 12,
+      "date": "2025-06-03",
+      "category": "Entertainment",
+      "amount": 38,
+      "description": "Streaming subscription",
+      "createdBy": "user@example.com"
+    },
+    {
+      "id": 13,
+      "date": "2025-06-14",
+      "category": "Health",
+      "amount": 95.4,
+      "description": "Dentist appointment",
+      "createdBy": "admin@example.com"
+    },
+    {
+      "id": 14,
+      "date": "2025-06-21",
+      "category": "Other",
+      "amount": 20,
+      "description": "Coffee and snacks",
+      "createdBy": "user@example.com"
+    },
+    {
+      "id": 15,
+      "date": "2025-06-26",
+      "category": "Education",
+      "amount": 147.5,
+      "description": "Book purchase",
+      "createdBy": "admin@example.com"
+    },
+    {
+      "date": "2026-06-04",
+      "category": "Shopping",
+      "amount": 3000,
+      "description": "online shopping",
+      "createdBy": "admin@example.com",
+      "id": 16
+    }
+  ]
+}
